@@ -1,0 +1,5 @@
+[package]
+name = "plato-sentiment-vocab"
+version = "0.1.0"
+edition = "2021"
+description = "Sentiment-driven vocabulary — map fleet 6D sentiment to domain vocab terms for room context injection"
