@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/plato_sentiment_vocab/__init__.py
+src/plato_sentiment_vocab/vocab.py
+src/plato_sentiment_vocab.egg-info/PKG-INFO
+src/plato_sentiment_vocab.egg-info/SOURCES.txt
+src/plato_sentiment_vocab.egg-info/dependency_links.txt
+src/plato_sentiment_vocab.egg-info/top_level.txt
